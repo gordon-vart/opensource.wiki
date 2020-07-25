@@ -39,7 +39,7 @@ See tileimage.exe --help
 
 *  tileimage.exe" -f "c:\temp\HeightMap.png" -i -q 127
 
-## Understanding image resolution and til resolution
+## Understanding image resolution and tile resolution
 
 This program was written to be used with Unreal Engine, although it could be used to generate tiles for any software.
 
