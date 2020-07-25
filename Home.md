@@ -5,7 +5,7 @@
 This command line program is used to convert height maps into tiled  images that can be imported into Unreal Engine ( or potentially other software).
 
 Usage:
-* Download and compile the project.
+* Download and compile the project. Open the solution file in Visual Studio and build. 
 * From the command line execute the program and it will generate the tiled images
 * Import the images into the software of your choice
 * * For Unreal Engine please see the following YouTube tutorial
