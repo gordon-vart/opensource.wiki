@@ -29,15 +29,15 @@ See tileimage.exe --help
 
 > Example - tile the image with defaults
 
-> tileimage.exe" -f "c:\temp\HeightMap.png" -t
+* tileimage.exe" -f "c:\temp\HeightMap.png" -t
 
 > Example - tile the image with quad override
 
-> tileimage.exe" -f "c:\temp\HeightMap.png" -t -q 127
+*  tileimage.exe" -f "c:\temp\HeightMap.png" -t -q 127
 
 > Example - only display info about image and proposed tiles
 
-> tileimage.exe" -f "c:\temp\HeightMap.png" -i -q 127
+*  tileimage.exe" -f "c:\temp\HeightMap.png" -i -q 127
 
 ## Understanding image resolution and til resolution
 
