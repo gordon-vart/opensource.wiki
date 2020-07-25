@@ -13,7 +13,33 @@ Usage:
 ## Command line options
 See tileimage.exe --help
 
-## Understanding image resolution and tile resolution
+`  -f, --filename      Required. Filename of image to tile.`
+
+  `-t, --tile          The image should be tiled`
+
+  `-c, --components    (Default: 2) The number of components. i.e. 2x2`
+
+  `-s, --sections      (Default: 1) The number of sections per component. i.e. 1x1`
+
+  `-q, --quads         (Default: 63) The number of quads per section. i.e. 7, 15, 31, 63, 127, 255`
+
+  `-i, --info          Display file info.`
+
+  `--help              Display this help screen.`
+
+> Example - tile the image with defaults
+
+> tileimage.exe" -f "c:\temp\HeightMap.png" -t
+
+> Example - tile the image with quad override
+
+> tileimage.exe" -f "c:\temp\HeightMap.png" -t -q 127
+
+> Example - only display info about image and proposed tiles
+
+> tileimage.exe" -f "c:\temp\HeightMap.png" -i -q 127
+
+## Understanding image resolution and til resolution
 
 This program was written to be used with Unreal Engine, although it could be used to generate tiles for any software.
 
