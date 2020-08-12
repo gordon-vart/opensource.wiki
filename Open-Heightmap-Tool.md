@@ -1,0 +1,1 @@
+This software allows you to tile height maps and also create craters in an existing landscape height map.
